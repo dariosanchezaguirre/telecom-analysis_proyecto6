@@ -18,6 +18,6 @@ Evaluar el comportamiento de los clientes de ConnectaTel (Latinoamérica) con da
 7. Análisis ejecutivo y recomendaciones.
 
 ## Cómo ejecutar
-1. Abre `S7_ConnectaTel_Resuelto.ipynb` en Google Colab o Jupyter (Python 3, pandas, seaborn, matplotlib).
+1. Abre el archivo en Google Colab o Jupyter (Python 3, pandas, seaborn, matplotlib).
 2. Coloca los tres CSV en `/datasets/` o en la misma carpeta del notebook (la primera celda detecta la ruta).
 3. Ejecuta *Run all*.
